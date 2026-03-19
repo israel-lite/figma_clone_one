@@ -1,0 +1,353 @@
+/* NicePage CSS Framework Styles */
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* NicePage Utility Classes */
+.u-clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.u-sheet {
+    width: 1140px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.u-container-layout {
+    position: relative;
+    min-height: 1px;
+    padding: 30px;
+}
+
+.u-expanded-width {
+    width: 100%;
+}
+
+/* Grid System */
+.u-grid {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -15px;
+}
+
+.u-grid-cols-4 > * {
+    flex: 0 0 25%;
+    padding: 15px;
+}
+
+/* Alignment Classes */
+.u-align-left {
+    text-align: left;
+}
+
+.u-align-right {
+    text-align: right;
+}
+
+.u-left-0 {
+    float: left;
+    width: 50%;
+    padding-right: 30px;
+}
+
+.u-right-0 {
+    float: right;
+    width: 50%;
+    padding-left: 30px;
+}
+
+/* Text Styles */
+.u-text {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+}
+
+.u-text-1 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.u-text-2 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+/* Header Styles */
+.u-header {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.u-header .u-sheet-1 {
+    padding: 20px 0;
+}
+
+.u-header .u-container-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+}
+
+.u-header .u-left-0 {
+    float: none;
+    width: auto;
+    padding-right: 0;
+}
+
+.u-header .u-text-1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+.u-menu {
+    display: flex;
+    align-items: center;
+}
+
+.u-nav {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.u-nav-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.u-nav-link:hover {
+    color: #007bff;
+}
+
+/* Button Styles */
+.u-btn {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.u-btn:hover {
+    background: #0056b3;
+}
+
+.u-btn-round {
+    border-radius: 25px;
+}
+
+/* Section Styles */
+.u-section-1 {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.u-section-1 .u-text-2 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.u-section-2 {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.u-section-2 .u-text-1 {
+    font-size: 42px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.u-section-2 .u-text-2 {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.u-section-2 .u-btn-1 {
+    background: #28a745;
+    padding: 15px 30px;
+    font-size: 18px;
+}
+
+.u-section-2 .u-btn-1:hover {
+    background: #218838;
+}
+
+/* Image Styles */
+.u-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.u-image-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+}
+
+.u-image-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Features Section */
+.u-section-3 {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.u-section-3 .u-container-layout {
+    text-align: center;
+    padding: 20px;
+}
+
+.u-section-3 .u-text-1 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.u-section-3 .u-text-2 {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 0;
+}
+
+/* Footer */
+.u-footer {
+    background: #f8f9fa;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid #eee;
+}
+
+.u-footer .u-text-1 {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .u-sheet {
+        width: 940px;
+    }
+}
+
+@media (max-width: 992px) {
+    .u-sheet {
+        width: 720px;
+    }
+    
+    .u-grid-cols-4 > * {
+        flex: 0 0 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .u-sheet {
+        width: 540px;
+    }
+    
+    .u-header .u-container-layout {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .u-left-0,
+    .u-right-0 {
+        float: none;
+        width: 100%;
+        padding: 0;
+        text-align: center;
+    }
+    
+    .u-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .u-section-1 .u-text-2 {
+        font-size: 36px;
+    }
+    
+    .u-section-2 .u-text-1 {
+        font-size: 32px;
+    }
+    
+    .u-grid-cols-4 > * {
+        flex: 0 0 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .u-sheet {
+        width: 100%;
+        padding: 0 15px;
+    }
+    
+    .u-container-layout {
+        padding: 20px 15px;
+    }
+    
+    .u-section-1 .u-text-2 {
+        font-size: 28px;
+    }
+    
+    .u-section-2 .u-text-1 {
+        font-size: 24px;
+    }
+    
+    .u-nav {
+        gap: 15px;
+    }
+    
+    .u-nav-link {
+        font-size: 14px;
+    }
+    
+    .u-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
